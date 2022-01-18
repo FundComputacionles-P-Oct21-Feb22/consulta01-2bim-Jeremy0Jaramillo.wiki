@@ -8,4 +8,16 @@
 
 ![](https://coggle-downloads-production.s3.eu-west-1.amazonaws.com/d6b247dd446b834feef760aec3a89cd3314126640b9630b4f7c1938f1d43b24e/Mac_OS.png?AWSAccessKeyId=ASIA4YTCGXFHI6G5767I&Expires=1642546228&Signature=BR%2Fsb1RCTel2OU7n%2BCjncdfsPS0%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEMH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJIMEYCIQCZXJwe4Dq8qQy9AgaEK8ZLNGT6n2RLXVn4AbDEl6K6JgIhALhm8Sf9gTsMTe561%2FHiWpXiBHLGJGujx%2B9FeyXLZ1hmKqUCCNr%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQABoMODc3NDUzMDMxNzU4Igx3pezvgC9d%2FDXr6eEq%2BQFJVH2EB%2ByS%2BSycR0wgGFLF8dVLC7ORuubuK%2BuulRYFqLoeuKeJ%2FMbMhhWUQsWUmTJ1hOdc%2BkTem8N2QfILiXo9kmXFit%2B%2BCbMQ0eAtyq83aX6016lVIkigIUZ7CrtfQKf1MnkV6fZQKdo4slWCuo0Vu5XciZNg6urgghDdykIzGcGOD%2FmQUT1w8AEQJ3Kqwuk%2BNzzgAKQqd0GmHx9Q%2BXBFze%2FejXWd50LF2x7Z0E0%2FHf%2F6CtRp2rufL8KotT21VM68Xd7aQtiKkasdwWBePBv8j46xg9gjgJkOTXE4RQ7mw%2BMKNSxxLrNzVu0j383uSgkwcWJj7hGFlYcwpdybjwY6mQF94LLovLijQ7XJhNbeHvcLEejydBGo5PFm56%2FJFvDBX5KCQPjd4cN6gKLxM4dvAHsRdKDJaweNpLmuiodxPjuZDjfnBWaXbhWTpJ8iImMgWl2BBjTY4eLwSnGHCBrp7sWt2pJjUu1u%2FgX%2F58zOa8nT4hBr4Vruh%2BkgrVUWps1DX%2Bh%2BMcHQnjp4JoWNmK3nkAh5aRytpREKmMY%3D)
 
-![](blob:https://web.whatsapp.com/acb60dd4-dfb8-4052-b7cb-aca701777d8d)
+
+Bibliografía#
+
+Martí, S. P. (2021, Octubre 22). Lista completa de todas las versiones Mac OS X y macOS. Retrieved from MacWorld: https://www.macworld.es/articulos/software-mac/nombres-versiones-mac-os-x-macos-3685567/
+
+Wikidebian. (2018, Mayo 23). Wikidebian. Retrieved from DebianReleases: https://wiki.debian.org/es/DebianReleases
+
+Wikipedia. (2021, Enero 9). Anexo:Versiones de Fedora. Retrieved from Wikipedia: https://es.wikipedia.org/wiki/Anexo:Versiones_de_Fedora
+
+Wikipedia. (2021, Enero 1). Microsoft Windows. Retrieved from Wikipedia: https://es.wikipedia.org/wiki/Microsoft_Windows
+
+wikiubuntu. (2012, Junio 11). Versiones de Ubuntu. Retrieved from guia-ubuntu: https://www.guia-ubuntu.com/index.php/Versiones_de_Ubuntu
+
